@@ -1,0 +1,35 @@
+.parent {
+  background-color: rgb(248, 205, 144);
+  width: 400px;
+  padding: 10px;
+  margin: 130px auto;
+}
+.firsttwo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+.one {
+  width: 198px;
+  height: 190px;
+  background-color: rgb(244, 169, 150, 255);
+}
+.two {
+  width: 198px;
+  height: 190px;
+  background-color: rgb(236, 197, 130, 255);
+}
+.secondtwo {
+  display: flex;
+  justify-content: space-between;
+}
+.three {
+  width: 198px;
+  height: 190px;
+  background-color: rgb(236, 197, 130, 255);
+}
+.four {
+  width: 198px;
+  height: 190px;
+  background-color: rgb(244, 169, 150, 255);
+}
